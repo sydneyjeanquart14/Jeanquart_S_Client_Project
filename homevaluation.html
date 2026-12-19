@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeanquart Realty</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sauce+One:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="ClientImages/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="ClientImages/favicon.svg">
+    <link rel="shortcut icon" href="ClientImages/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="ClientImages/apple-touch-icon.png">
+    <link rel="manifest" href="ClientImages/site.webmanifest">
+</head>
+<header class="site-header">
+    <div class="header-top">
+        <img src="ClientImages/JRlogo.png" alt="Jeanquart Realty Logo" class="logo">
+        <h1>
+            Jeanquart Realty
+        </h1>
+        <h3>1408 Green Bay Rd.<br>
+            Sturgeon Bay, WI 54235
+        </h3>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="ClientImages/Instagram.svg" alt="Instagram Logo">
+            </a>
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="ClientImages/Facebook.svg" alt="Facebook Logo">
+            </a>
+        </div>
+        <div class="hamburger" onclick="toggleNav()">
+            <hr>
+            <hr>
+            <hr>
+        </div>
+    </div>
+    <nav class="navigation" id="myNav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="homevaluation.html">Home Valuation</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+    <div class="valuation-heading">
+        <h2>Home Valuation</h2>
+        <p>Curious what your home is worth? Let Jeanquart Realty help you get started by filling out the provided form.</p>
+    </div>
+    <div class="valuation-form">
+        <form>
+        <h3>Your Current Property Information</h3>
+             <label>Property Address *</label>
+                <input type="text" placeholder="Property Address" required>
+            <label>City *</label>
+                <input type="text" placeholder="City" required>
+            <label>Zip Code *</label>
+                <input type="text" placeholder="Zip Code" required>
+        <h3>Contact Information</h3>
+            <label>First Name *</label>
+                <input type="text" placeholder="First Name" required>
+            <label>Last Name *</label>
+                <input type="text" placeholder="Last Name" required>
+            <label>Email Address *</label>
+                <input type="email" placeholder="Email Address" required>
+            <label>Phone Number *</label>
+                <input type="tel" placeholder="Phone Number" required>
+                <p class="disclaimer">
+                    By submitting this form with your telephone number, you are consenting for Jeanquart Realty and authorized representatives to contact you even if your name is on the Federal "Do-not-call List."
+                </p>
+            <div class="form-buttons">
+                <button type="submit">Send Message</button>
+                <button type="reset">Reset</button>
+            </div>
+    </div>
+    <div class="next-steps">
+        <h2>What Happens Next?</h2>
+        <h3>1. Share Your Property Details</h3>
+            <p>Fill out the form with your home's address and contact information.</p>
+        <h3>2. We'll Review Your Information</h3>
+            <p>Our team will take a closer look at your property.</p>
+        <h3>3. We'll Be in Touch</h3>
+            <p>Someone from Jeanquart Realty will follow up with you in 1-2 business days.</p>
+    </div>
+<body class="valuation-page">
+</body>
+</main>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeanquart Realty</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sauce+One:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="ClientImages/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="ClientImages/favicon.svg">
+    <link rel="shortcut icon" href="ClientImages/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="ClientImages/apple-touch-icon.png">
+    <link rel="manifest" href="ClientImages/site.webmanifest">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-top">
+        <img src="ClientImages/JRlogo.png" alt="Jeanquart Realty Logo" class="logo">
+        <h1>Jeanquart Realty</h1>
+        <h3>
+            1408 Green Bay Rd.<br>
+            Sturgeon Bay, WI 54235
+        </h3>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="ClientImages/Instagram.svg" alt="Instagram Logo">
+            </a>
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="ClientImages/Facebook.svg" alt="Facebook Logo">
+            </a>
+        </div>
+        <div class="hamburger" onclick="toggleNav()">
+            <hr>
+            <hr>
+            <hr>
+        </div>
+    </div>
+    <nav class="navigation" id="myNav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="homevaluation.html">Home Valuation</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+    <div class="property-layout">
+        <div class="search-section">
+            <form id="property-search">
+                <div class="filters">
+                    <input
+                        type="text"
+                        id="location-search"
+                        placeholder="City, Neighborhood, Zipcode...">
+                    <select id="price-filter">
+                        <option value="all">Any Price</option>
+                        <option value="200000">Under $200,000</option>
+                        <option value="400000">$200,000 - $400,000</option>
+                        <option value="600000">$400,000 - $600,000</option>
+                        <option value="800000">$600,000 - $800,000</option>
+                        <option value="1000000">$800,000 - $1 Million</option>
+                        <option value="1000001">$1 Million+</option>
+                    </select>
+                    <select id="bed-filter">
+                        <option value="0">All Beds</option>
+                        <option value="1">1+ Beds</option>
+                        <option value="2">2+ Beds</option>
+                        <option value="3">3+ Beds</option>
+                        <option value="4">4+ Beds</option>
+                        <option value="5">5+ Beds</option>
+                    </select>
+                    <select id="bath-filter">
+                        <option value="0">All Baths</option>
+                        <option value="1">1+ Baths</option>
+                        <option value="2">2+ Baths</option>
+                        <option value="3">3+ Baths</option>
+                        <option value="4">4+ Baths</option>
+                    </select>
+                    <select id="type-filter">
+                        <option value="all">All Property Types</option>
+                        <option value="Residential">Residential</option>
+                        <option value="Waterfront">Waterfront</option>
+                        <option value="Land">Land</option>
+                        <option value="Vacation Homes">Vacation Homes</option>
+                        <option value="Commercial">Commercial</option>
+                    </select>
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+        </div>
+        <div class="map-section">
+            <iframe
+                src="https://maps.google.com/maps?q=44.9652725,-87.2605223&z=10&output=embed">
+            </iframe>
+        </div>
+    </div>
+    <section class="listings-section">
+        <h2>Real Estate & Homes for Sale</h2>
+        <p id="results-count">4 properties found</p>
+        <div class="property-listings" id="property-listings">
+            <div class="property-card"
+                data-price="350000"
+                data-beds="3"
+                data-baths="2"
+                data-type="Waterfront"
+                data-location="Sturgeon Bay Door County 54235">
+                <div class="property-image">
+                    <img src="ClientImages/waterfront.jpeg" alt="Waterfront home">
+                    <span class="property-status">Active</span>
+                </div>
+                <div class="property-details">
+                    <h3>$350,000</h3>
+                    <p>3 Beds - 2 Baths - 1,800 Sq Ft</p>
+                    <p>Sturgeon Bay, WI 54235</p>
+                    <small>MLS Code: 123456</small>
+                </div>
+            </div>
+            <div class="property-card"
+                data-price="275000"
+                data-beds="3"
+                data-baths="2"
+                data-type="Residential"
+                data-location="Egg Harbor Door County 54209">
+                <div class="property-image">
+                    <img src="ClientImages/Residental.avif" alt="Residential home">
+                    <span class="property-status">Active</span>
+                </div>
+                <div class="property-details">
+                    <h3>$275,000</h3>
+                    <p>3 Beds - 2 Baths - 1,600 Sq Ft</p>
+                    <p>Egg Harbor, WI 54209</p>
+                    <small>MLS Code: 234567</small>
+                </div>
+            </div>
+            <div class="property-card"
+                data-price="525000"
+                data-beds="4"
+                data-baths="3"
+                data-type="Vacation Homes"
+                data-location="Fish Creek Door County 54212">
+                <div class="property-image">
+                    <img src="ClientImages/Fish Creek.webp" alt="Vacation home">
+                    <span class="property-status">Active</span>
+                </div>
+                <div class="property-details">
+                    <h3>$525,000</h3>
+                    <p>4 Beds - 3 Baths - 2,200 Sq Ft</p>
+                    <p>Fish Creek, WI 54212</p>
+                    <small>MLS Code: 345678</small>
+                </div>
+            </div>
+            <div class="property-card"
+                data-price="150000"
+                data-beds="0"
+                data-baths="0"
+                data-type="Land"
+                data-location="Sister Bay Door County 54234">
+                <div class="property-image">
+                    <img src="ClientImages/Land.jpg" alt="Vacant land">
+                    <span class="property-status">Active</span>
+                </div>
+                <div class="property-details">
+                    <h3>$150,000</h3>
+                    <p>Vacant Land</p>
+                    <p>Sister Bay, WI 54234</p>
+                    <small>MLS Code: 456789</small>
+                </div>
+            </div>
+        </div>
+        <p id="no-results" style="display: none;">
+            No properties match your search. Try changing your filters.
+        </p>
+    </section>
+</main>
+</body>
+</html>

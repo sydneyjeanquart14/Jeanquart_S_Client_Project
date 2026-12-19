@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeanquart Realty</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script>
+    <link rel="icon" type="image/png" href="ClientImages/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="ClientImages/favicon.svg">
+    <link rel="shortcut icon" href="ClientImages/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="ClientImages/apple-touch-icon.png">
+    <link rel="manifest" href="ClientImages/site.webmanifest">
+</head>
+<header class="site-header">
+    <div class="header-top">
+        <img src="ClientImages/JRlogo.png" alt="Jeanquart Realty Logo" class="logo">
+        <h1>
+            Jeanquart Realty
+        </h1>
+        <h3>1408 Green Bay Rd.<br>
+            Sturgeon Bay, WI 54235
+        </h3>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="ClientImages/Instagram.svg" alt="Instagram Logo">
+            </a>
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="ClientImages/Facebook.svg" alt="Facebook Logo">
+            </a>
+        </div>
+        <div class="hamburger" onclick="toggleNav()">
+            <hr>
+            <hr>
+            <hr>
+        </div>
+    </div>
+    <nav class="navigation" id="myNav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="homevaluation.html">Home Valuation</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main class="contact-container">
+    <div class="contact-info">
+        <div class="contact-box">
+            <h2>Phone</h2>
+            <p>(920). 333. 3301</p>
+        </div>
+        <div class="contact-box">
+            <h2>Email Address</h2>
+            <p>JeanquartRealtyDC@gmail.com</p>
+        </div>
+        <div class="contact-box">
+            <h2>Office Address</h2>
+            <p>1408 Green Bay Rd. Sturgeon Bay, WI 54235</p>
+        </div>
+        <div class="contact-box">
+            <h2>Hours</h2>
+            <p>Monday - Friday, 9 a.m. - 5 p.m. CST</p>
+        </div>
+    </div>
+    <div class="contact-form">
+        <h1>Send us a message</h1>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
