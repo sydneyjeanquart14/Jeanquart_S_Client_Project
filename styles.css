@@ -22,10 +22,10 @@ main > p {
     align-items: center;
     justify-content: space-between;
     padding: 10px 25px;
-    height: 80px;
+    height: 150px;
 }
 .logo {
-    width: 133px;
+    width: 230px;
 }
 .header-top h1 {
     font-size: 38px;
@@ -472,6 +472,7 @@ main > p {
     height: 300px;
     object-fit: contain;
     object-position: center bottom;
+    background-color: white;
     margin: 0 auto;
 }
 .team-info {
